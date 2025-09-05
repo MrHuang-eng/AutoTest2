@@ -1,0 +1,8 @@
+[INFO] [2025-09-05 10:53:41.140] : info log.py -> <module> line:59
+[WARNING] [2025-09-05 10:53:41.144] : warning log.py -> <module> line:60
+[ERROR] [2025-09-05 10:53:41.145] : error log.py -> <module> line:61
+[CRITICAL] [2025-09-05 10:53:41.145] : critical log.py -> <module> line:62
+[INFO] [2025-09-05 10:54:35.021] : info log.py -> <module> line:59
+[WARNING] [2025-09-05 10:54:35.021] : warning log.py -> <module> line:60
+[ERROR] [2025-09-05 10:54:35.021] : error log.py -> <module> line:61
+[CRITICAL] [2025-09-05 10:54:35.021] : critical log.py -> <module> line:62
